@@ -23,7 +23,7 @@ export const kilometrosLyrics = [
   { time: 77.467, text: "Pero antes muerto que dejar de soñar" },
   { time: 96.180, text: "Si sigo comiendo pizza" },
   { time: 98.254, text: "Me voy a transformar en tortuga ninja" },
-  { time: 101.149, text: "Lo mismo son cien mil que poca gente" },
+  { time: 101.149, text: "Lo mismo son diez mil que poca gente" },
   { time: 104.073, text: "Lo importante es trasmitir lo que se siente" },
   { time: 108.099, text: "Tantos comentarios" },
   { time: 109.870, text: "Tantas vueltas que se dan, tanto escenario" },

@@ -1,0 +1,66 @@
+.vivre-paper {
+  background: radial-gradient(ellipse at center, #fffdf4, #fcebd2);
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% 95%, 95% 97%, 90% 94%, 85% 98%,
+    80% 94%, 75% 97%, 70% 95%, 65% 98%, 60% 95%, 55% 97%,
+    50% 95%, 45% 98%, 40% 94%, 35% 97%, 30% 95%, 25% 97%,
+    20% 95%, 15% 98%, 10% 94%, 5% 96%, 0% 95%
+  );
+  border: 2px solid #7b341e;
+  box-shadow: 0 0 30px rgba(255, 85, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efecto de fuego superior */
+.burn-middle::before,
+.burn-low::before,
+.burn-dead::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 20px;
+  background: radial-gradient(ellipse, rgba(255, 100, 0, 0.4), transparent 70%);
+  animation: flame-top 1.5s infinite ease-in-out;
+  z-index: 2;
+  pointer-events: none;
+}
+
+@keyframes flame-top {
+  0% { opacity: 0.4; transform: translateY(0); }
+  100% { opacity: 0.8; transform: translateY(-3px); }
+}
+
+/* Cenizas */
+.ash {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(50, 50, 50, 0.5);
+  border-radius: 50%;
+  top: -10px;
+  animation: ashFall 5s infinite linear;
+  z-index: 3;
+}
+
+@keyframes ashFall {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(180px) translateX(-20px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.ash-0 { left: 5%; animation-delay: 0s; }
+.ash-1 { left: 15%; animation-delay: 1s; }
+.ash-2 { left: 25%; animation-delay: 2s; }
+.ash-3 { left: 35%; animation-delay: 3s; }
+.ash-4 { left: 45%; animation-delay: 4s; }
+.ash-5 { left: 55%; animation-delay: 2.5s; }
+.ash-6 { left: 65%; animation-delay: 1.5s; }
+.ash-7 { left: 75%; animation-delay: 0.5s; }
+.ash-8 { left: 85%; animation-delay: 3.5s; }
+.ash-9 { left: 95%; animation-delay: 4.5s; }
